@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "wb-parser"
+version = "0.1.0"
+description = ""
+authors = ["AleksandrLyo <al.lyo@yandex.ru>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+aiohttp = "^3.13.3"
+pandas = "^2.3.3"
+openpyxl = "^3.1.5"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
